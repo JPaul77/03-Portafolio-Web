@@ -1,10 +1,9 @@
 /* HOJA DE ESTILOS DEL PORTAFOLIO WEB - JEAN PAUL TIPÁN */
-/* Importar 2 fuentes de Google: Inter para textos y Poppins para títulos */
 
 /* Importar 2 fuentes de Google: Open Sans para textos y Montserrat para títulos */
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap");
 
-/* VARIABLES GLOBALES DESCRIPTIVAS */
+/* VARIABLES */
 :root {
     /* Fondos */
     --fondo-pantalla: #f4f7f5;              /* Blanco verdoso muy claro para el fondo general */
@@ -196,7 +195,7 @@ nav a.activo {
     color: var(--texto-sobre-oscuro);
     text-decoration: none;
 }
-/* IMÁGENES Y VÍDEOS RESPONSIVOS */
+/* IMÁGENES Y VÍDEOS  */
 img {
     width: 100%;
     max-width: 100%;
