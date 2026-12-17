@@ -32,12 +32,12 @@
 
         <section>
             <h2>Envíame un Mensaje</h2>
-            <form>
+            <form id="formContacto">
                 <fieldset>
                     <legend>Datos de Contacto</legend>
                     <p>
                         <label for="nombre">Nombre completo:</label><br>
-                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Martin Calle" required>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. María Gómez" required>
                     </p>
                     <p>
                         <label for="correo">Correo electrónico:</label><br>
@@ -45,7 +45,7 @@
                     </p>
                     <p>
                         <label for="telefono">Teléfono o WhatsApp (opcional):</label><br>
-                        <input type="text" id="telefono" name="telefono" placeholder="Ej.099 *** **** ">
+                        <input type="text" id="telefono" name="telefono" placeholder="Ej. 099 123 4567">
                     </p>
                 </fieldset>
 
@@ -54,14 +54,31 @@
                     <p>
                         <label for="asunto">¿En qué te puedo ayudar?</label><br>
                         <select id="asunto" name="asunto">
-                            <option>Manejo de Redes Sociales y Contenido</option>
-                            <option>Publicidad Digital y Estrategia de Ventas</option>
-                            <option>Creación de Página Web</option>
-                            <option>Propuesta o Colaboración</option>
+                            <option value="redes">Manejo de Redes Sociales y Contenido</option>
+                            <option value="publicidad">Publicidad Digital y Estrategia de Ventas</option>
+                            <option value="web">Creación de Página Web</option>
+                            <option value="colaboracion">Propuesta o Colaboración</option>
                         </select>
                     </p>
+
+                    <!-- NUEVO: Grupo Choice (Radio) -->
+                    <div class="grupo-opcion">
+                        <p><strong>1. ¿Cómo prefieres que te contacte? (Elige 1 opción):</strong></p>
+                        <label><input type="radio" name="medio_contacto" value="WhatsApp"> WhatsApp</label>
+                        <label><input type="radio" name="medio_contacto" value="Correo"> Correo electrónico</label>
+                        <label><input type="radio" name="medio_contacto" value="Llamada"> Llamada telefónica</label>
+                    </div>
+
+                    <!-- NUEVO: Grupo Checkbox -->
+                    <div class="grupo-opcion">
+                        <p><strong>2. ¿Qué servicios te interesan? (Elige al menos 2):</strong></p>
+                        <label><input type="checkbox" name="servicios_interes" value="Redes Sociales"> Manejo de Redes Sociales</label>
+                        <label><input type="checkbox" name="servicios_interes" value="Publicidad Digital"> Publicidad Digital y Pauta</label>
+                        <label><input type="checkbox" name="servicios_interes" value="Pagina Web"> Creación de Página Web</label>
+                    </div>
+
                     <p>
-                        <label for="mensaje">Cuéntame sobre tu negocio:</label><br>
+                        <label for="mensaje">Cuéntame sobre tu negocio o idea:</label><br>
                         <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí los detalles de lo que necesitas..." required></textarea>
                     </p>
                 </fieldset>
@@ -85,8 +102,20 @@
     </main>
 
     <footer>
-        <p>Última actualización: <time datetime="2026-11-29">29 de Noviembre del 2026</time></p>
+        <p>Última actualización: <time datetime="2026-12-16">16 de Diciembre del 2026</time></p>
         <p>&copy; 2026 Jean Paul Tipán. Todos los derechos reservados.</p>
     </footer>
+
+    <!-- NUEVO: Modal personalizado acorde a tu estilo -->
+    <div id="modalError" class="modal-fondo">
+        <div class="modal-contenido">
+            <h3>Revisa tu formulario</h3>
+            <ul id="listaErrores"></ul>
+            <button type="button" id="btnCerrarModal" class="boton">Entendido</button>
+        </div>
+    </div>
+
+    <!-- Enlace a tu archivo JavaScript -->
+    <script src="js/validacion.js"></script>
 </body>
 </html>

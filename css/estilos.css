@@ -195,7 +195,8 @@ nav a.activo {
     color: var(--texto-sobre-oscuro);
     text-decoration: none;
 }
-/* IMÁGENES Y VÍDEOS  */
+
+/* IMÁGENES Y VÍDEOS */
 img {
     width: 100%;
     max-width: 100%;
@@ -281,6 +282,61 @@ textarea {
     border-radius: 8px;
     font-family: var(--fuente-textos);
     font-size: 1rem;
+}
+
+/* OPCIONES RADIO Y CHECKBOX */
+.grupo-opcion {
+    margin: 1rem 0;
+}
+
+.grupo-opcion p {
+    margin-bottom: 0.4rem;
+}
+
+.grupo-opcion label {
+    display: block;
+    margin-bottom: 0.35rem;
+    cursor: pointer;
+}
+
+/* MODAL PERSONALIZADO DE ERRORES */
+.modal-fondo {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.55);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-fondo.mostrar {
+    display: flex;
+}
+
+.modal-contenido {
+    background-color: var(--fondo-tarjetas);
+    border: 2px solid var(--fondo-boton);
+    border-radius: var(--redondeo-esquinas);
+    box-shadow: var(--sombra-tarjetas-hover);
+    padding: 1.75rem;
+    max-width: 420px;
+    width: 90%;
+    text-align: left;
+}
+
+.modal-contenido h3 {
+    margin-top: 0;
+    color: var(--texto-principal);
+}
+
+.modal-contenido ul {
+    color: #b91c1c;
+    margin-bottom: 1.25rem;
+    padding-left: 1.25rem;
 }
 
 /* PIE DE PÁGINA */
